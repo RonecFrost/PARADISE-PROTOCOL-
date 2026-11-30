@@ -1,0 +1,13 @@
+{
+  "name": "paradise-protocol",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "tunnel": "node server.cjs --tunnel",
+    "test": "node test.cjs"
+  },
+  "dependencies": {
+    "ws": "8.18.3"
+  }
+}
